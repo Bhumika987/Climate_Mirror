@@ -169,7 +169,7 @@ The AI nudge is prompted with the user's exact weekly numbers and asked for a si
 
 ## 👤 Author
 
-**Bhumika Sahu** — April 2026  
+**Bhumika Sahu** — January 2026  
 [GitHub](https://github.com/Bhumika987) 
 
 ---
