@@ -1,0 +1,18 @@
+{
+  "weekly_emissions": 57.4,
+  "cluster": {
+    "cluster_id": 0,
+    "cluster_name": "Unknown",
+    "description": "",
+    "similar_users": 0
+  },
+  "future_prediction": 1496.316947530386,
+  "change_probability": 0.92,
+  "nudge": {
+    "nudge_text": "You're ready for change! Use public transport for half your trips (35% reduction)",
+    "nudge_type": "challenge",
+    "focus_area": "Cab Travel",
+    "potential_reduction": 35,
+    "confidence": 92.0
+  }
+}

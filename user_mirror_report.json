@@ -1,0 +1,88 @@
+{
+  "weekly_total_kg": 70.7,
+  "daily_average_kg": 10.1,
+  "peak_day_kg": 12.0,
+  "highest_impact_category": "food",
+  "human_translation": {
+    "ac_hours": 636.4,
+    "tree_months": 106.1,
+    "phone_charges": 84855,
+    "car_km": 321.4
+  },
+  "social_comparison": {
+    "percentile_better_than": 21.9,
+    "rating": "high_impact",
+    "comparison": "Your emissions are 283% of average",
+    "peer_group": "urban professionals, age 25-40"
+  },
+  "six_month_prediction": {
+    "total_kg": 1838.5,
+    "trees_needed": 229.8,
+    "ac_years": 1.9
+  },
+  "behaviour_pattern": [
+    {
+      "date": "2026-01-17",
+      "categories": {
+        "food": 5.9,
+        "travel": 2.3712204538190553,
+        "shopping": 1.0,
+        "digital": 0.22890052091784022
+      }
+    },
+    {
+      "date": "2026-01-18",
+      "categories": {
+        "food": 5.9,
+        "travel": 2.6337740328795327,
+        "shopping": 1.0,
+        "digital": 0.31081901134185136
+      }
+    },
+    {
+      "date": "2026-01-19",
+      "categories": {
+        "food": 4.7,
+        "travel": 2.449969149783814,
+        "shopping": 0.0,
+        "digital": 0.3628215417156881
+      }
+    },
+    {
+      "date": "2026-01-20",
+      "categories": {
+        "food": 5.9,
+        "travel": 3.645518867075279,
+        "shopping": 0.0,
+        "digital": 0.2461131549941989
+      }
+    },
+    {
+      "date": "2026-01-21",
+      "categories": {
+        "food": 5.9,
+        "travel": 3.224968312325481,
+        "shopping": 1.0,
+        "digital": 0.3435316106713675
+      }
+    },
+    {
+      "date": "2026-01-22",
+      "categories": {
+        "food": 5.9,
+        "travel": 5.297479044801657,
+        "shopping": 0.0,
+        "digital": 0.3683861328435576
+      }
+    },
+    {
+      "date": "2026-01-23",
+      "categories": {
+        "food": 5.9,
+        "travel": 4.769117183019944,
+        "shopping": 1.0,
+        "digital": 0.36015222000223845
+      }
+    }
+  ]
+}

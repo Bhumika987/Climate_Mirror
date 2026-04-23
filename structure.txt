@@ -1,0 +1,67 @@
+
+Run the demo:
+
+bash
+python main_demo.py
+Test basic functionality:
+
+bash
+python quick_test.py
+📁 Project Structure
+text
+Climate Folder/
+├── 📁 models/                    # Trained ML models
+├── 📄 behavioural_model.py      # Core behavioural engine
+├── 📄 ml_engine.py             # AI/ML components
+├── 📄 data_generator.py        # User data generation
+├── 📄 streamlit_app.py         # MAIN WEB APP (Streamlit)
+├── 📄 climate_demo.html        # Backup HTML demo
+├── 📄 main.py                  # Console demo
+├── 📄 requirements.txt         # Dependencies
+├── 📄 presentation.md          # Pitch script
+├── 📄 README_DEMO.md           # Demo instructions
+└── 📄 user_mirror_report.json  # Sample output
+
+**To run what we've built:**
+```bash
+# 1. Create virtual environment (optional but recommended)
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# 2. Install dependencies
+pip install numpy pandas scikit-learn python-dotenv
+
+# 3. Run the demo
+python main_demo.py
+Expected output shows:
+
+Weekly emissions in kg CO₂
+
+Translated to human terms (AC hours, trees needed)
+
+Social comparison (better than X% of people)
+
+6-month prediction
+
+Behavioural insight
+
+Next Step (Tomorrow):
+We'll add the ML components:
+
+K-means clustering for behaviour segmentation
+
+Regression model for personalized predictions
+
+Change probability modeling
+
+Simple web interface
+
+Action items for you right now:
+
+Run python main_demo.py - see the mirror in action
+
+Modify test_day in quick_test.py with your own habits
+
+Think about 2-3 more "human translation" metrics we could add
+
+The foundation is laid! The behavioural science framework is working. Tomorrow we make it intelligent. 🚀
